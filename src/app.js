@@ -12,7 +12,7 @@ app.use(
   cors({
     origin: [
       "http://localhost:5173",
-      "https://todobackend-cx8p.onrender.com",
+      "https://todo-todo-todo.vercel.app",
     ],
     credentials: true,
   })
