@@ -17,6 +17,7 @@ const generateAccessAndRefreshToken=async(id)=>{
 
 const registerUser=asyncHandler(
     async(req,res)=>{
+        console.log("register user call hua")
         const {email,password,name}=req.body
         if(!email?.trim()) throw new ApiError(400,"email is required")
         if(!password?.trim()) throw new ApiError(400,"password is required")
@@ -39,6 +40,7 @@ const registerUser=asyncHandler(
 
 const loginUser=asyncHandler(
     async(req,res)=>{
+        console.log("login user call hua")
         const {email,password}=req.body
         if(!email?.trim()) throw new ApiError(400,"email is required")
         if(!password?.trim()) throw new ApiError(400,"password is required")
