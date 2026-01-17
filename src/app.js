@@ -7,12 +7,16 @@ dotenv.config()
 const app=express()
 app.use(express.json())
 app.use(express.urlencoded({extended:true}))
+
 app.use(
   cors({
-    origin: "http://localhost:5173",
+    origin: [
+      "http://localhost:5173",
+      "https://todobackend-cx8p.onrender.com",
+    ],
     credentials: true,
   })
-)
+);
 app.use(cookieParser())
 
 
